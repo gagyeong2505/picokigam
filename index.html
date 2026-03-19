@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>picogram</title>
+  <!-- css 연결 -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/main2.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/component.css">
+  <!-- google symbol : outlined -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&" />
+  <!-- goolge symbol : rounded -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&" />
+</head>
+<body id="component">
+  <!-- picogram 탑 섹션 -->
+  <div class="top-section">
+    <!-- 2순위 -> 1순위로 변경 -->
+    <div class="top-bar">
+      <div class="logo-box">
+        <h1 class="lh1">
+          <a href="#" class="lg-bf"></a>
+        </h1>  
+      </div>
+      <nav class="menu-box">
+        <!-- 1차메뉴 구조만: ul>li*6>a[href="#"]{menu0$} -->
+         <!-- menu2-box에 마우스가 올라가있을 때 2차메뉴가 사라지지 않는 포인트 수정
+             : li 안쪽에 들어있던 배경 박스를 ul의 형재로 빼주기  -->
+        <ul>
+          <li>
+            <a href="#" class="fs-18 fc-fff">피코그램</a>
+            <!-- 2차메뉴 -->
+            <!-- 2순위 -> 1순위 -->
+            <div class="menu2">
+              <nav class="m2-con">
+                <!-- ul*6>li*5>a[href="#"]{m2-li$} -->
+                <!-- 1 -->
+                <ul>
+                  <li><a href="#">CEO 메시지</a></li>
+                  <li><a href="#">회사소개</a></li>
+                  <li><a href="#">인재채용</a></li>
+                  <li><a href="#">오시는 길</a></li>
+                </ul>
+                <!-- 2 -->
+                <ul>
+                  <li><a href="#">연구소 소개</a></li>
+                  <li><a href="#">보유기술</a></li>
+                  <li><a href="#">국내외 특허</a></li>
+                  <li><a href="#">국책 과제</a></li>
+                </ul>
+                <!-- 3 -->
+                <ul>
+                  <li><a href="#">Pureal Brand</a></li>
+                  <li><a href="#">카운터 탑 정수기</a></li>
+                  <li><a href="#">피처 정수기</a></li>
+                  <li><a href="#">정수 필터</a></li>
+                  <li><a href="#">소재 및 부품</a></li>
+                </ul>
+                <!-- 4 -->
+                <ul>
+                  <li><a href="#">주가 정보</a></li>
+                  <li><a href="#">공시현황</a></li>
+                  <li><a href="#">투자자 공고사항</a></li>
+                </ul>
+                <!-- 5 -->
+                <ul>
+                  <li><a href="#">공지사항</a></li>
+                  <li><a href="#">피코그램 소식</a></li>
+                  <li><a href="#">홍보센터</a></li>
+                </ul>
+                <!-- 6 -->
+                <ul>
+                  <li><a href="#">자료실</a></li>
+                  <li><a href="#">B2B 상담문의</a></li>
+                </ul>
+              </nav>
+            </div>
+          </li>
+          <li>
+            <a href="#" class="fs-18 fc-fff">연구개발</a>
+            <div class="menu2">
+              <nav class="m2-con">
+                <!-- ul*6>li*5>a[href="#"]{m2-li$} -->
+                <!-- 1 -->
+                <ul>
+                  <li><a href="#">CEO 메시지</a></li>
+                  <li><a href="#">회사소개</a></li>
+                  <li><a href="#">인재채용</a></li>
+                  <li><a href="#">오시는 길</a></li>
+                </ul>
+                <!-- 2 -->
+                <ul>
+                  <li><a href="#">연구소 소개</a></li>
+                  <li><a href="#">보유기술</a></li>
+                  <li><a href="#">국내외 특허</a></li>
+                  <li><a href="#">국책 과제</a></li>
+                </ul>
+                <!-- 3 -->
+                <ul>
+                  <li><a href="#">Pureal Brand</a></li>
+                  <li><a href="#">카운터 탑 정수기</a></li>
+                  <li><a href="#">피처 정수기</a></li>
+                  <li><a href="#">정수 필터</a></li>
+                  <li><a href="#">소재 및 부품</a></li>
+                </ul>
+                <!-- 4 -->
+                <ul>
+                  <li><a href="#">주가 정보</a></li>
+                  <li><a href="#">공시현황</a></li>
+                  <li><a href="#">투자자 공고사항</a></li>
+                </ul>
+                <!-- 5 -->
+                <ul>
+                  <li><a href="#">공지사항</a></li>
+                  <li><a href="#">피코그램 소식</a></li>
+                  <li><a href="#">홍보센터</a></li>
+                </ul>
+                <!-- 6 -->
+                <ul>
+                  <li><a href="#">자료실</a></li>
+                  <li><a href="#">B2B 상담문의</a></li>
+                </ul>
+              </nav>
+            </div>
+          </li>
+          <li>
+            <a href="#" class="fs-18 fc-fff">제품</a>
+            <div class="menu2">
+              <nav class="m2-con">
+                <!-- ul*6>li*5>a[href="#"]{m2-li$} -->
+                <!-- 1 -->
+                <ul>
+                  <li><a href="#">CEO 메시지</a></li>
+                  <li><a href="#">회사소개</a></li>
+                  <li><a href="#">인재채용</a></li>
+                  <li><a href="#">오시는 길</a></li>
+                </ul>
+                <!-- 2 -->
+                <ul>
+                  <li><a href="#">연구소 소개</a></li>
+                  <li><a href="#">보유기술</a></li>
+                  <li><a href="#">국내외 특허</a></li>
+                  <li><a href="#">국책 과제</a></li>
+                </ul>
+                <!-- 3 -->
+                <ul>
+                  <li><a href="#">Pureal Brand</a></li>
+                  <li><a href="#">카운터 탑 정수기</a></li>
+                  <li><a href="#">피처 정수기</a></li>
+                  <li><a href="#">정수 필터</a></li>
+                  <li><a href="#">소재 및 부품</a></li>
+                </ul>
+                <!-- 4 -->
+                <ul>
+                  <li><a href="#">주가 정보</a></li>
+                  <li><a href="#">공시현황</a></li>
+                  <li><a href="#">투자자 공고사항</a></li>
+                </ul>
+                <!-- 5 -->
+                <ul>
+                  <li><a href="#">공지사항</a></li>
+                  <li><a href="#">피코그램 소식</a></li>
+                  <li><a href="#">홍보센터</a></li>
+                </ul>
+                <!-- 6 -->
+                <ul>
+                  <li><a href="#">자료실</a></li>
+                  <li><a href="#">B2B 상담문의</a></li>
+                </ul>
+              </nav>
+            </div>
+          </li>
+          <li>
+            <a href="#" class="fs-18 fc-fff">투자정보</a>
+            <div class="menu2">
+              <nav class="m2-con">
+                <!-- ul*6>li*5>a[href="#"]{m2-li$} -->
+                <!-- 1 -->
+                <ul>
+                  <li><a href="#">CEO 메시지</a></li>
+                  <li><a href="#">회사소개</a></li>
+                  <li><a href="#">인재채용</a></li>
+                  <li><a href="#">오시는 길</a></li>
+                </ul>
+                <!-- 2 -->
+                <ul>
+                  <li><a href="#">연구소 소개</a></li>
+                  <li><a href="#">보유기술</a></li>
+                  <li><a href="#">국내외 특허</a></li>
+                  <li><a href="#">국책 과제</a></li>
+                </ul>
+                <!-- 3 -->
+                <ul>
+                  <li><a href="#">Pureal Brand</a></li>
+                  <li><a href="#">카운터 탑 정수기</a></li>
+                  <li><a href="#">피처 정수기</a></li>
+                  <li><a href="#">정수 필터</a></li>
+                  <li><a href="#">소재 및 부품</a></li>
+                </ul>
+                <!-- 4 -->
+                <ul>
+                  <li><a href="#">주가 정보</a></li>
+                  <li><a href="#">공시현황</a></li>
+                  <li><a href="#">투자자 공고사항</a></li>
+                </ul>
+                <!-- 5 -->
+                <ul>
+                  <li><a href="#">공지사항</a></li>
+                  <li><a href="#">피코그램 소식</a></li>
+                  <li><a href="#">홍보센터</a></li>
+                </ul>
+                <!-- 6 -->
+                <ul>
+                  <li><a href="#">자료실</a></li>
+                  <li><a href="#">B2B 상담문의</a></li>
+                </ul>
+              </nav>
+            </div>
+          </li>
+          <li>
+            <a href="#" class="fs-18 fc-fff">뉴스룸</a>
+            <div class="menu2">
+              <nav class="m2-con">
+                <!-- ul*6>li*5>a[href="#"]{m2-li$} -->
+                <!-- 1 -->
+                <ul>
+                  <li><a href="#">CEO 메시지</a></li>
+                  <li><a href="#">회사소개</a></li>
+                  <li><a href="#">인재채용</a></li>
+                  <li><a href="#">오시는 길</a></li>
+                </ul>
+                <!-- 2 -->
+                <ul>
+                  <li><a href="#">연구소 소개</a></li>
+                  <li><a href="#">보유기술</a></li>
+                  <li><a href="#">국내외 특허</a></li>
+                  <li><a href="#">국책 과제</a></li>
+                </ul>
+                <!-- 3 -->
+                <ul>
+                  <li><a href="#">Pureal Brand</a></li>
+                  <li><a href="#">카운터 탑 정수기</a></li>
+                  <li><a href="#">피처 정수기</a></li>
+                  <li><a href="#">정수 필터</a></li>
+                  <li><a href="#">소재 및 부품</a></li>
+                </ul>
+                <!-- 4 -->
+                <ul>
+                  <li><a href="#">주가 정보</a></li>
+                  <li><a href="#">공시현황</a></li>
+                  <li><a href="#">투자자 공고사항</a></li>
+                </ul>
+                <!-- 5 -->
+                <ul>
+                  <li><a href="#">공지사항</a></li>
+                  <li><a href="#">피코그램 소식</a></li>
+                  <li><a href="#">홍보센터</a></li>
+                </ul>
+                <!-- 6 -->
+                <ul>
+                  <li><a href="#">자료실</a></li>
+                  <li><a href="#">B2B 상담문의</a></li>
+                </ul>
+              </nav>
+            </div>
+          </li>
+          <li>
+            <a href="#" class="fs-18 fc-fff">고객지원</a>
+            <div class="menu2">
+              <nav class="m2-con">
+                <!-- ul*6>li*5>a[href="#"]{m2-li$} -->
+                <!-- 1 -->
+                <ul>
+                  <li><a href="#">CEO 메시지</a></li>
+                  <li><a href="#">회사소개</a></li>
+                  <li><a href="#">인재채용</a></li>
+                  <li><a href="#">오시는 길</a></li>
+                </ul>
+                <!-- 2 -->
+                <ul>
+                  <li><a href="#">연구소 소개</a></li>
+                  <li><a href="#">보유기술</a></li>
+                  <li><a href="#">국내외 특허</a></li>
+                  <li><a href="#">국책 과제</a></li>
+                </ul>
+                <!-- 3 -->
+                <ul>
+                  <li><a href="#">Pureal Brand</a></li>
+                  <li><a href="#">카운터 탑 정수기</a></li>
+                  <li><a href="#">피처 정수기</a></li>
+                  <li><a href="#">정수 필터</a></li>
+                  <li><a href="#">소재 및 부품</a></li>
+                </ul>
+                <!-- 4 -->
+                <ul>
+                  <li><a href="#">주가 정보</a></li>
+                  <li><a href="#">공시현황</a></li>
+                  <li><a href="#">투자자 공고사항</a></li>
+                </ul>
+                <!-- 5 -->
+                <ul>
+                  <li><a href="#">공지사항</a></li>
+                  <li><a href="#">피코그램 소식</a></li>
+                  <li><a href="#">홍보센터</a></li>
+                </ul>
+                <!-- 6 -->
+                <ul>
+                  <li><a href="#">자료실</a></li>
+                  <li><a href="#">B2B 상담문의</a></li>
+                </ul>
+              </nav>
+            </div>
+          </li>
+        </ul>
+        <!-- 1순위 -->
+        <div class="menu2-box"></div>
+      </nav>
+      <div class="user-box">
+        <div class="shop-btn-box">
+          <div class="shop-btn">
+            <a href="#" class="sb-ti">
+            <!-- ::before - cart -->
+              퓨리얼 브랜드몰
+            <!-- ::after - arrow -->
+            </a>
+          </div> 
+        </div>
+        <div class="lg-box">
+          <span class="language material-symbols-rounded">language</span>
+          <span class="fs-14 fc-fff">EN</span>
+        </div>
+      </div>
+    </div>
+    <div class="banner img-box-bn">
+      <img src="img/pico_img/banner.jpg" alt="배너 이미지">
+    </div>
+  </div>
+
+  <!-- KIGAM -->
+  <!-- 1순위 -->
+  <div class="all-box">
+    <!-- 초록색 박스 (absolute로 띄워주기) -->
+    <div class="back-bg"></div>
+    <!-- 안쪽 구조 (display로 유지) -->
+    <div class="container">
+      <div class="ui-box">
+        <div class="title-box">
+          <span class="fw-900 fs-50 fc-fff">ISSUE</span>
+          <span class="fw-900 fs-30 fc-fff">지질자원</span>
+        </div>
+        <div class="prev-next-box">
+          <div class="slide-icon prev-icon-box">
+            <span class="material-symbols-rounded prev-icon">arrow_left_alt</span>
+          </div>
+          <div class="slide-icon next-icon-box">
+            <span class="material-symbols-rounded next-icon">arrow_right_alt</span>
+          </div>
+        </div>
+        <div class="more-btn">
+          <span class="fc-fff">더보기</span>
+          <span class="material-symbols-rounded next-icon">arrow_right_alt</span>
+        </div>
+      </div>
+      <div class="img-list-box">
+        <div class="img-list">
+          <a href="#">
+            <div class="im-li-img-box">
+              <img src="img/KIGAM_img/galleryThumbView 1.png" alt="galleryThumbView1">
+            </div>
+            <div class="im-li-text-box">
+              <span class="S-CD fs-21">기후변화 속 가뭄, 스마트 지...</span>
+              <div class="sub-text">
+                <span class="fc-707070">기후변화 속 가뭄, 스마트 지하수 활용 글 하...</span>
+                <span class="S-CD fs-13 fc-868686">2023-12-06</span>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="img-list">
+          <a href="#">
+            <div class="im-li-img-box">
+              <img src="img/KIGAM_img/galleryThumbView 2.png" alt="galleryThumbView 2">
+            </div>
+            <div class="im-li-text-box">
+              <span class="S-CD fs-21">기후변화 속 가뭄, 스마트 지...</span>
+              <div class="sub-text">
+                <span class="fc-707070">기후변화 속 가뭄, 스마트 지하수 활용 글 하...</span>
+                <span class="S-CD fs-13 fc-868686">2023-12-06</span>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="img-list">
+          <a href="#">
+            <div class="im-li-img-box">
+              <img src="img/KIGAM_img/galleryThumbView 3.png" alt="galleryThumbView 3">
+            </div>
+            <div class="im-li-text-box">
+              <span class="S-CD fs-21">기후변화 속 가뭄, 스마트 지...</span>
+              <div class="sub-text">
+                <span class="fc-707070">기후변화 속 가뭄, 스마트 지하수 활용 글 하...</span>
+                <span class="S-CD fs-13 fc-868686">2023-12-06</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

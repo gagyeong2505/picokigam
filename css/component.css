@@ -1,0 +1,37 @@
+#component .language {
+  font-size: 16px; color: #fff;
+}
+
+/* 슬라이드 화면 전환 ui */
+.prev-next-box {
+	/* border: 1px solid red; */
+	display: inline-flex;
+	/* 너비가 기본값일때 0으로 나올 수 있도록 처리 */
+	/* display: flex;로 바뀌는 건 동일 + 부모의 너비에 따라 본인의 너비가 0 혹은 100이 될지 선택  */
+	/* 버튼 구조 짤때 많이 사용됨 */
+	gap: 15px;
+}
+.slide-icon {
+	border: 1px solid #fff;
+	width: 58px; height: 58px;
+	border-radius: 50px;
+	display: flex; align-items: center;
+	justify-content: center;
+}
+
+/* 왼쪽(prev) */
+/* <span class="material-symbols-rounded prev-icon">arrow_left_alt</span> */
+#component .prev-icon {
+  font-size: 28px; color: #fff;
+}
+
+/* 오른쪽(next) */
+/* <span class="material-symbols-rounded next-icon">arrow_right_alt</span> */
+#component .next-icon {
+  font-size: 28px; color: #fff;
+}
+
+/* 더보기 버튼 */
+.more-btn {
+	display: flex; align-items: center;
+}

@@ -1,0 +1,78 @@
+.all-box {
+  /* border: 1px solid red; */
+  height: 660px;
+  position: relative;
+  /* 아래 정렬 = container 정렬 위한 플렉스 속성 */
+  display: flex;
+  align-items: center; justify-content: center;
+  margin-top: 400px; margin-bottom: 400px;
+}
+
+.back-bg {
+  width: 790px; height: 100%;
+  /* back-bg에 높이를 주지 않는 이유
+     = back-bg를 absolute로 변경시키면 부모의 높이가 작아지기 때문에 */
+  background-color: #2B4347;
+  position: absolute;
+  /* 위치속성을 주지 않으면 body를 부모로 삼는다 */
+  /* back-bg가 꾸밈요소 이기 때문에 container 대신 back-bg에 absolute를 제공한다 */
+  top: 0; left: 0;
+}
+.container {
+  width: 1420px; height: 440px;
+  /* absolute로 띄워져 있는 구조가 먼저 보임
+     relative를 제공하면서 힘을 더 강하게 바꿔줌 */
+  position: relative;
+  /* background-color: gray; */
+  display: flex; justify-content: space-between;
+}
+.ui-box {
+  /* background-color: orange; */
+  display: flex; flex-direction: column;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+.title-box {
+  /* background-color: yellowgreen; */
+  display: flex; gap: 8; 
+  flex-direction: column;
+}
+.title-box span {
+  display: block;
+}
+/* 
+.more-btn {
+  background-color: indianred;
+} */
+
+.img-list-box {
+  /* background-color: orangered; */
+  display: flex; gap: 20px;
+}
+.img-list {
+  background-color: #fff;
+  width: 370px;
+  /* box-shadow: 수평이동px 수직이동px blurpx spreadpx color */
+  box-shadow: 20px 20px 20px 0px rgba(0, 0, 0, 0.1);
+  padding-left: 40px; padding-top: 40px;
+  box-sizing: border-box;
+}
+.img-list > a {
+  /* background-color: red; */
+  display: flex; flex-direction: column;
+  gap: 36px; height: 100%;
+}
+.img-list > a > .im-li-img-box {
+  overflow: hidden;
+}
+.img-list > a > .im-li-text-box {
+  display: flex; flex-direction: column;
+  gap: 31px;
+}
+.img-list > a > .im-li-text-box span {
+  display: block;
+}
+.img-list > a .sub-text {
+  display: flex; flex-direction: column;
+  gap: 18px;
+}

@@ -1,0 +1,271 @@
+/* ---- 상단 구조 ---- */
+.top-section {
+  background-color: #a1a1a1;
+}
+
+/* --- 상단바 --- */
+.top-bar {
+  height: 100px;
+  background-color: rgba(0,0,0,0.6);
+  /* 공중에 띄우기 */
+  position: absolute;
+  /* left:0; right:0; -> 스크롤의 너비를 제외한 너비 적용
+     구조 자체가 왼쪽 ~ 오른쪽 끝 까지 공간을 차지하고 있음을 의미
+     == width: 100%; */
+  left: 0; right: 0;
+  display: flex; align-items: center;
+  justify-content: space-between;
+  padding-left: 38px; padding-right: 38px;
+  transition: 0.6s;
+  /* 본인의 본래의 위치를 유지한채
+  스크롤을 내린다면 따라내려오는 구조를 만들때 자주 사용됨 */
+  position: fixed;
+  z-index: 2;
+}
+/* top-bar 높이 -> height: 100px; => 90px; */
+.top-bar:hover {
+  height: 90px;
+  background-color: #eff0cc;
+}
+
+/* -- logo-box -- */
+.logo-box {
+  /* border: 1px solid red; */
+  width: 265PX;
+}
+.lg-bf {
+  /* background-color: pink; */
+  display: block; 
+}
+
+/* a::before -> a태그 첫째 자식으로 생성됨 */
+.lg-bf::before {
+  content: "";
+  background-image: url(../img/pico_img/logo_white.svg);
+  width: 143px; height: 34px;
+  display: block;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  transition: 0.6s;
+}
+.lh1:hover .lg-bf::before {
+  background-image: url(../img/pico_img/logo_color.svg);
+}
+
+/* -- menu -- */
+.menu-box {
+  height: 100%;
+  /* border: 1px solid red; */
+  /* position: relative; */
+}
+
+.menu-box > ul {
+  display: flex; 
+  height: 100%; /* 부모인 .menu-box의 높이를 상속받을 수 있도록 */
+}
+.menu-box > ul > li {
+  width: 135px; height: 100%;
+  /* background-color: pink; */
+  /* text-align: center; */
+  /* a태그를 가운데로 오도록 하는 정렬을 li에 적용해준 상태 */
+  display: flex; justify-content: center;
+  align-items: center;
+}
+.menu-box > ul > li > a {
+  position: relative;
+}
+/* top-bar가 줄어드는 애니메이션에 맞춰 a태그를 움직이게 하기위해 */
+/* .menu-box > ul > li > a {
+  line-height: 100px;
+  background-color: red;
+  display: block;
+  color: #fff;
+} */
+
+
+/* 1차메뉴 li에 hover시 2차메뉴가 나타나도록 하는 애니메이션 */
+/* .menu-box > ul > li:hover .menu2-box {
+  height: calc(100vh - 90px);
+  height가 0으로 커스텀 되어있는 상태에서 마우스를 올렸을 때
+     본래의 높이를 다시 가져옴으로써 구조가 보이게 됨
+} */
+
+/* 수정 후: ul에 hover시 2차메뉴의 배경이 나타날 수 잇도록 */
+.menu-box > ul:hover + .menu2-box {
+  height: calc(100vh - 90px);
+} 
+/* 수정 후: */
+.menu-box > ul > li:hover .menu2 {
+  height: 358px;
+  border-top: 1px solid #e5e5e5;
+}
+
+/* 2차메뉴 */
+.menu2-box {
+  position: absolute;
+  background-color: rgba(0,0,0,0.7);
+  left: 0; top: 100%;
+  width: 100%;
+  /* top-bar 호버 애니메이션 적용 전 2차메뉴의 높이 */
+  /* height: calc(100vh - 100px); */
+  height: 0; overflow: hidden;
+  transition: 0.6s;
+}
+.menu2 {
+  /* 임의로 설정한 속성/속성값 */
+  /* height: 350px; */
+  position: absolute;
+  left: 0; right: 0;
+  top: 100%; z-index: 1;
+  background-color: #fff;
+  height: 0; overflow: hidden;
+  transition: 0.6s;
+}
+.m2-con {
+  /* background-color: pink; */
+  width: 820px; height: 358px;
+  margin-left: auto; margin-right: auto;
+  display: flex;
+}
+.m2-con>ul {
+  /* border: 1px solid #000; */
+  flex-grow: 1; flex-basis: 0;
+  border-right: 1px solid #e5e5e5;
+  display: flex; flex-direction: column;
+  /* padding: 상하px 좌우px; (중간에 , 와 같은 부호가 없어야함)*/
+  padding: 27px 10px; gap: 7px;
+}
+/* .m2-con 자식인 ul들 중 첫번째 ul 커스텀 */
+.m2-con>ul:first-child {
+  border-left: 1px solid #e5e5e5;
+}
+.m2-con>ul>li{
+  background-color: antiquewhite;
+}
+.m2-con>ul>li:hover a{
+  color: #9B2234;
+  font-weight: 700;
+}
+.m2-con>ul>li>a {
+  /* background-color: red; */
+  padding: 2px 0;
+  /* 부모가 inline 요소로 커스텀됨 */
+  display: inline-flex;
+  position: relative;
+  color: #a1a1a1;
+  transition: 0.3s;
+}
+
+.m2-con>ul>li:hover a::before {
+  /* 2차메뉴 li에 hover시 opcity 0(투명) 상태의 ::before가
+     opacity 1(반투명) 상태로 변경  */
+  opacity: 1;
+}
+.m2-con>ul>li>a::before {
+  content: "";
+  position: absolute;
+  background-color: #9B2234;
+  width: 4px; height: 4px;
+  border-radius: 10px;
+  left: 101%; top: -1%;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.m2-con>ul>li:hover a::after {
+  width: 100%;
+}
+.m2-con>ul>li>a::after {
+  content: "";
+  position: absolute;
+  background-color: #9B2234;
+  height: 1px; width: 0;
+  /* width: 100%; (기본 너비) */
+  left: 0; bottom: 0;
+  transition: 0.3s;
+}
+
+/* -- user -- */
+.user-box {
+  width: 265px;
+  /* background-color: pink; */
+  display: flex; justify-content: space-between;
+  align-items: center;
+  /* opacity: 0; */
+}
+.user-box > .shop-btn-box {
+  /* background-color: #a1a1a1; */
+  border: 2px solid rgba(255,255,255,0.5);
+  padding: 1px;
+  border-radius: 50px;
+  box-sizing: border-box;
+}
+.shop-btn {
+  /* background-color: rgba(255, 0, 0, 0.5); */
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 13px 25px; /* padding: 상하값 좌우값 */
+  border-radius: 50px;
+  box-sizing: border-box;
+  color: #fff; font-size: 15px;
+}
+
+/* .shop-btn-box에 마우스 올렸을 때 .sb-ti 텍스트의 색상이 바뀌도록 */
+.shop-btn-box:hover .sb-ti {
+  color: #0971CE;
+}
+
+/* .sb-ti:hover {
+  color: #0971CE;
+} */
+
+.sb-ti { 
+  /* background-color: pink; */
+  /* ::before / ::after를 보이게 할 수 있도록 부모의 너비 혹은 높이를 상속받아 자식이 보이게 해줌 */
+  display: flex; align-items: center;
+  gap: 8px;
+  transition: 0.6s;
+}
+
+.sb-ti::before, .sb-ti::after {
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  transition: 0.6s;
+}
+
+/* .sb-ti 첫번째 자식 (::before) */
+.sb-ti::before {
+  content: "";
+  /* background-color: gray; */
+  width: 18px; height: 17px;
+  background-image: url(../img/pico_img/cart_white.png);
+}
+/* .shop-btn-box에 마우스 올렸을 때 ::before의 bg-img가 바뀌게 */
+.shop-btn-box:hover .sb-ti::before {
+  background-image: url(../img/pico_img/cart_color.png);
+}
+/* .sb-ti 막내 자식 (::after) */
+.sb-ti::after {
+  content: "";
+  /* background-color: gray; */
+  width: 8px; height: 9px;
+  background-image: url(../img/pico_img/arrow_white.png);
+}
+/* .shop-btn-box에 마우스 올렸을 때 ::after의 bg-img가 바뀌게 */
+.shop-btn-box:hover .sb-ti::after {
+  background-image: url(../img/pico_img/arrow_color.png);
+}
+.user-box > .lg-box {
+  /* background-color: #b1b1b1; */
+  display: flex; align-items: center;
+  gap: 10px;
+}
+
+
+/* --- 배너--- */
+.banner {
+  /* 100vh: viewport가 갖고있는 높이만큼만(100%) 보여줌 */
+  height: 100vh;
+  background-color: #c1c1c1;
+}
